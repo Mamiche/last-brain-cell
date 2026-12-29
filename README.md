@@ -1,19 +1,34 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="Last Brain Cell logo" width="160">
+  <img src="assets/logo.svg" alt="Q-BRAIN logo" width="160">
 </p>
 
-# Last Brain Cell (BRAIN)
+# Q-BRAIN (QBRAIN)
 
-An ERC-20 meme coin contract for EVM-compatible networks.
+The meme coin for the AI era, built to outlive the quantum transition.
+
+AI agents are coming on-chain. Quantum computers are coming for today's
+signatures. Q-BRAIN is the brain cell that survives both.
 
 ## Token properties
 
-- Name: `Last Brain Cell`
-- Symbol: `BRAIN`
+- Name: `Q-BRAIN`
+- Symbol: `QBRAIN`
 - Decimals: 18
-- Fixed supply: 1,000,000,000 BRAIN
+- Fixed supply: 1,000,000,000 QBRAIN
 - All tokens are minted once to the non-zero `initialHolder` passed to the constructor.
 - No owner, post-deployment minting, transfer tax, blacklist, or upgrade mechanism.
+
+## Post-quantum, honestly
+
+An ERC-20 contract does not change the signature scheme of the network it
+runs on: on EVM chains, transactions are still signed with ECDSA today.
+Q-BRAIN does not pretend otherwise.
+
+The roadmap is to add post-quantum signature verification (for example
+ML-DSA / Dilithium-style schemes) at the application layer, so AI agents
+holding QBRAIN can prove control with quantum-resistant keys as the
+ecosystem migrates, and to redeploy on post-quantum-ready networks when
+they mature.
 
 The contract does not deploy itself, select a network, provide liquidity, or make any claim
 about the token's value. Review the deployment address and network carefully before deploying.
